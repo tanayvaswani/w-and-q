@@ -1,0 +1,5 @@
+REDIS_HOST = "localhost"
+REDIS_PORT = 6379
+REDIS_DB_NUMBER = 0
+REDIS_PASSWORD = "secret"
+REDIS_QUEUE_NAME = "tasks"
