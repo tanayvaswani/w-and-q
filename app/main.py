@@ -47,3 +47,6 @@ def main(num_messages: int, delay: float = 1):
         push_message(db, message_json)
 
         sleep(delay)
+
+if __name__ == "__main__":
+    main(30, 0.1)
