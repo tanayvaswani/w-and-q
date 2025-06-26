@@ -24,6 +24,7 @@ def redis_db():
     return db
 
 
+
 def push_back_message(db: redis.Redis, message: str):
     db.lpush(config.REDIS_QUEUE_NAME, message)
 
