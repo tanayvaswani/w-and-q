@@ -27,6 +27,7 @@ def redis_db():
 def push_message(db: redis.Redis, message: str):
     db.lpush(config.REDIS_QUEUE_NAME, message)
 
+
 def main(num_messages: int, delay: float = 1):
     db = redis_db()
 
@@ -47,6 +48,7 @@ def main(num_messages: int, delay: float = 1):
         push_message(db, message_json)
 
         sleep(delay)
+
 
 if __name__ == "__main__":
     main(30, 0.1)
